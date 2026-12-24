@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+coverage/
+.angular/
+*.log
+.env
+.env.*
+!.env.example
+results/
+log.html
+report.html
+output.xml
+.vscode/
+.idea/
